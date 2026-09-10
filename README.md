@@ -104,5 +104,5 @@ Possible improvements include:
 * Add a single-player mode
 * Add an AI opponent
 * Add score tracking
-* Create a graphical interface
+
 
