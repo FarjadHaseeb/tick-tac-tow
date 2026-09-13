@@ -97,7 +97,7 @@ tic-tac-toe/
 
 ## Future Improvements
 
-Possible improvements include:
+Possible improvements include
 
 * Add input validation
 * Add a restart option
