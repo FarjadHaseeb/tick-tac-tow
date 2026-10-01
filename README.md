@@ -97,8 +97,6 @@ tic-tac-toe/
 
 ## Future Improvements
 
-Possible improvements include
-
 * Add input validation
 * Add a restart option
 * Add a single-player mode
